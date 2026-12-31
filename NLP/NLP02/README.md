@@ -32,7 +32,8 @@ PRT(Peer Review Template)
 배운 점 / 어려웠던 점 / 문제 해결 과정 / 다음에 해 볼 것(고유명사 제거, 독립영화 target 추가, 다중 학습 평균)이 매우 구체적이고 솔직하게 정리되어 있어,
 중간 출력을 직접 확인하는 습관의 중요성, cos_sim 수식 한 줄이 전체 결과에 미친 영향 등 직접 경험한 인사이트가 잘 담겨 있는 내용이 인상적이였다.
 
-<img width="1652" height="794" alt="image" src="https://github.com/user-attachments/assets/ae068ebc-cee0-437c-beef-e3ffbcf5d753" />
+<img width="1661" height="335" alt="image" src="https://github.com/user-attachments/assets/e987b270-861f-463d-acd9-e08b5d69463b" />
+
 
 
 ## 5. 코드가 간결하고 효율적인가요?
